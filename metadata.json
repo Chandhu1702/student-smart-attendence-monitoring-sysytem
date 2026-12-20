@@ -1,0 +1,6 @@
+{
+  "name": "ClassLedger",
+  "description": "A responsive Student Attendance Monitoring System for tracking daily roll call, student rosters, and attendance metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
